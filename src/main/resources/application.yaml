@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: demo
+server:
+  port: 9090
+kinley:
+  client-id: ramesh
+  client-secret: 7sdjkwY$nsfkjh(8@hfd
+student-kinley:
+  id: suresh
+  secret: k$9urw%sfkdlhgwU23@kfdn
